@@ -2,8 +2,8 @@ $ErrorActionPreference = 'Stop'
 
 # Filee's own Setup (src/Filee.Setup upstream, since 2.0), x64 only, installed for all users. It takes the switches
 # of the Inno Setup installer it replaced.
-$url64      = 'https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-win-Setup.exe'
-$checksum64 = '08d7f5519f32e3d6635312745164d4cb18836010129108ce1a65e55bd7c781a5'
+$url64      = 'https://github.com/KnifeLemon/Filee/releases/download/v2.6.0/Filee-2.6.0-win-Setup.exe'
+$checksum64 = '0c65b1ca3a73ae07a5030ec725e9ccccd48fc2fd0162f421cff25727950854e2'
 
 $pp = Get-PackageParameters
 
